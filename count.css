@@ -1,0 +1,62 @@
+.bg-container {
+    background-image: linear-gradient(to left, #690cb0, #dac0ff, #f3eaff, #f2ebfe, #ffffff);
+    padding: 30px;
+}
+
+.heading {
+    color: #690cb0;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.para-text {
+    color: #3e4c59;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.image {
+    height: 50px;
+    width: 50px;
+}
+
+.seconds {
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+.seconds-text {
+    color: #3e4c59;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+.speed-typing-test {
+    border: 2px solid #9aa5b1;
+    border-radius: 8px;
+    background-color: #f3eaff;
+    padding: 20px;
+}
+
+.quote-input {
+    border-radius: 8px;
+    width: 100%;
+}
+
+.quote-display {
+    font-size: 20px;
+    font-family: "Roboto";
+    color: #3e4c59;
+}
+
+.submit-button {
+    background-color: #690cb0;
+    color: white;
+    border-radius: 8px;
+}
+
+.reset-button {
+    background-color: white;
+    margin-left: 30px;
+    border-radius: 8px;
+}
